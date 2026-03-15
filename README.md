@@ -18,14 +18,30 @@
 
 # 🚀 Featured Projects
 
-### 🌾 Smart Crop Planner
-A region and season based crop recommendation system that helps farmers choose suitable crops and provides guidance for better farming practices.
+### 🎓 Alumni Meet  
+🔗 https://github.com/pramodhvamshi/Alumni-Meet  
 
-### 🎓 Smart Student Hub
-A centralized web platform to track student activities, achievements, approvals, and automatically generate digital portfolios.
+Built a centralized alumni management platform to streamline communication, event coordination, mentorship opportunities, and career tracking.
 
-### 🌐 Personal Portfolio Website
-A portfolio website showcasing my projects, technical skills, and development journey.
+**Technologies Used:** MongoDB, Express.js, React.js, Node.js (MERN Stack)
+
+---
+
+### 🔐 Clerk Authentication Web App  
+🔗 https://github.com/pramodhvamshi/clerk-authentication-app  
+
+Developed a secure authentication-based web application using **Clerk**, enabling user sign-up, sign-in, and session management with modern authentication flows.
+
+**Technologies Used:** Expo, React Native, React Native Web, Clerk Authentication
+
+---
+
+### 🍽 Food Management System  
+🔗 https://github.com/pramodhvamshi/Food-Management-System  
+
+Developed a web-based system to optimize meal planning, inventory tracking, and order management, improving operational efficiency and reducing food waste for institutions and catering services.
+
+**Technologies Used:** MongoDB, Express.js, React.js, Node.js (MERN Stack)
 
 ---
 
